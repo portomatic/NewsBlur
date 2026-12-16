@@ -28,7 +28,7 @@ jobs:
   # on a separate runner so they don't contend with simulator startup.
   swift-package-tests:
     name: iOS Swift package tests
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -38,7 +38,7 @@ jobs:
 
   ios-tests:
     name: iOS Tests
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     defaults:
       run:
         working-directory: clients/ios
@@ -124,7 +124,7 @@ jobs:
   # a slow runner can coalesce a whole drag into a tap.
   ios-ui-tests:
     name: iOS UI Tests
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 120
     defaults:
       run:
